@@ -22,7 +22,7 @@ Explore the wiki to learn more about YAP's features and configuration options:
 
 ## Contributing
 
-Contributions are welcome! If you want to improve YAP, fix bugs, or add features, visit the [[GitHub repository](https://github.com/yetAnotherPim/yap)](https://github.com/yetAnotherPim/yap) to explore the code and submit a pull request.
+Contributions are welcome! If you want to improve YAP, fix bugs, or add features, visit the [GitHub repository](https://github.com/yetAnotherPim/yap) to explore the code and submit a pull request.
 
 Please include appropriate tests with your contributions.
 
@@ -32,4 +32,4 @@ Visit the [[official YAP website](https://yet-another-pim.eu/)](https://yet-anot
 
 ---
 
-**Yet Another PIM (YAP)** — A self-hosted Product Information Management system, made in the EU 🇪🇺
+**Yet Another PIM (YAP)** — A self-hosted Product Information Management system, made in EU 🇪🇺
