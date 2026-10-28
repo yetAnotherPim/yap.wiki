@@ -4,4 +4,4 @@
 
 [Official Website](https://yet-another-pim.eu/) · [GitHub Repository](https://github.com/yetAnotherPim/yap) · [Wiki](https://github.com/yetAnotherPim/yap/wiki)
 
-Made in the EU 🇪🇺
+Made in EU 🇪🇺
