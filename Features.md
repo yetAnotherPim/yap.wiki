@@ -145,6 +145,11 @@ The available interface languages are provided through translation files in the 
 ![Language Selection](https://github.com/user-attachments/assets/3048b420-abce-4fd4-b6c7-9e0817238e99)
 
 ## Custom Product Identifiers
+
+YAP allows you to define custom product identifiers to match your business requirements.
+
+Examples include GTIN (Global Trade Item Number), EAN (European Article Number), and internal article numbers. You can configure the identifiers that are relevant to your products instead of being restricted to a fixed set of predefined identifiers.
+
 ## Advanced Field Filtering
 ## Personalized Table Views
 ## Seamless Software Updates
