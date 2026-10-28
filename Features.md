@@ -226,14 +226,24 @@ These checks help administrators identify configuration problems and operational
 
 ![System Status](https://github.com/user-attachments/assets/0c9aa540-9a47-4fb0-9a40-09793b9e82b8)
 
-Product Variants & Inherited Attributes
-External File Storage
-Real-Time Update Notifications
-Event-Driven Updates
-Flexible Data Import & Export
-Configurable Product Feed Generator
-Channel-Specific Exports
-Custom Data Entities
-Scalable Search & Caching
-Rich Demo Data
-AI-Powered Enrichment & Translation
+## Asynchronous Batch Editing
+
+YAP processes batch product updates asynchronously using Symfony Messenger. This allows bulk changes to be handled in the background rather than requiring all updates to be completed during the initial request.
+
+Asynchronous processing helps keep the application responsive when updating large numbers of products.
+
+## Features in Development
+
+The following features are currently under development and are not yet generally available:
+
+- **Product Variants & Inherited Attributes** — Support for product variants and inherited product attributes.
+- **External File Storage** — Integration with external storage systems for files and assets.
+- **Real-Time Update Notifications** — Notifications when product data changes.
+- **Event-Driven Updates** — Event-based processing of product updates.
+- **Flexible Data Import & Export** — Configurable import and export of product data.
+- **Configurable Product Feed Generator** — Generation of product feeds with configurable settings.
+- **Channel-Specific Exports** — Export product data tailored to specific sales channels.
+- **Custom Data Entities** — Support for defining additional data entities.
+- **Scalable Search & Caching** — Improvements to search performance and caching for larger catalogs.
+- **Rich Demo Data** — More comprehensive sample data for demonstrations and evaluation.
+- **AI-Powered Enrichment & Translation** — AI-assisted enrichment and translation of product information.
