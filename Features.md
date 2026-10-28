@@ -193,8 +193,30 @@ YAP is extensively tested using automated tests to help ensure software quality,
 Automated tests help detect regressions early, verify expected behavior, and provide confidence when introducing new features or modifying existing functionality. This supports continuous development while helping maintain a stable and reliable application.
 
 ## Role Management
-## Digital Asset Management
+
+YAP provides role-based access control to manage user permissions and restrict access to administrative functions according to each user's responsibilities.
+
+The application distinguishes between three roles:
+
+- **Editor:** Can edit product data.
+- **Admin:** Can manage product types, including identifiers, fields, and products, as well as manage locales.
+- **Super Admin:** Can manage users and access the Plugin Manager.
+
+This separation of responsibilities helps ensure that users have access to the functionality they need while keeping sensitive administrative operations restricted to authorized roles.
+
+Digital Asset Management
+
+YAP allows you to upload and manage digital assets such as product images and documents, including technical data sheets.
+
+Assets can be assigned to translatable product fields, allowing different files or images to be maintained for different languages. This makes it possible to provide localized product images and documentation for different markets.
+
 ## Automated Data Cleansing
+
+YAP automatically cleans up field values and translations that are no longer associated with the corresponding product type. This helps maintain data consistency when product type configurations change and prevents obsolete field data from accumulating.
+
+The cleanup is handled by the Scheduler plugin.
+
+For more details, see the [[Scheduler plugin documentation](https://github.com/yetAnotherPim/yap/wiki/Plugins#scheduler)](https://github.com/yetAnotherPim/yap/wiki/Plugins#scheduler).
 
 Product Variants & Inherited Attributes
 External File Storage
