@@ -216,7 +216,7 @@ YAP automatically cleans up field values and translations that are no longer ass
 
 The cleanup is handled by the Scheduler plugin.
 
-For more details, see the [[Scheduler plugin documentation](https://github.com/yetAnotherPim/yap/wiki/Plugins#scheduler)](https://github.com/yetAnotherPim/yap/wiki/Plugins#scheduler).
+For more details, see the [[Scheduler plugin documentation](https://github.com/yetAnotherPim/yap/wiki/Plugins#scheduler)].
 
 ## System Status Checks
 
