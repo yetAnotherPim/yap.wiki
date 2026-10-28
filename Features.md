@@ -171,8 +171,27 @@ You can select multiple filters, configure their criteria, and apply them togeth
 ![Filter #2](https://github.com/user-attachments/assets/271a7f66-1392-4988-80c4-cb73c6011074)
 
 ## Personalized Table Views
+
+YAP allows each user to customize their product list view according to their individual needs.
+
+Users can choose which columns are displayed in the product overview and arrange them in their preferred order. Available columns depend on the product fields and data supported by the application.
+
+These personal column settings make it easier to focus on relevant product information and tailor the overview to different workflows without affecting other users' views.
+
+![Columns](https://github.com/user-attachments/assets/48258a50-a5a6-4f42-b3eb-d0b693ae25b5)
+
 ## Seamless Software Updates
+
+YAP places a strong emphasis on making software updates as simple and reliable as possible. Our goal is to enable users to keep their installations up to date while minimizing maintenance effort and reducing the risk of disrupting existing workflows.
+
+We continuously strive to make the update process straightforward and predictable, helping users benefit from improvements, bug fixes, and new features with minimal overhead.
+
 ## Comprehensive Automated Testing
+
+YAP is extensively tested using automated tests to help ensure software quality, reliability, and maintainability.
+
+Automated tests help detect regressions early, verify expected behavior, and provide confidence when introducing new features or modifying existing functionality. This supports continuous development while helping maintain a stable and reliable application.
+
 ## Role Management
 ## Digital Asset Management
 ## Automated Data Cleansing
