@@ -38,15 +38,34 @@ These templates provide a consistent structure for products of the same type whi
 
 ![Configuring Field options](https://github.com/user-attachments/assets/d27fcfb3-eb8e-4227-b123-4734fca32d9a)
 
+## Centralized Product Data Management
+
+YAP provides a central place to manage product information, combining product master data, identifiers, and configurable fields in a single interface.
+
+### Product Master Data
+
+Manage essential product information such as the product type, identifiers, and timestamps. Identifiers such as GTIN and INT can be maintained alongside the product's other data.
+
+![Product Master Data](https://github.com/user-attachments/assets/f88c49cb-4605-41f0-addc-1315f24d9fd4)
+
+### Dynamic Product Fields
+
+The Fields tab displays the fields defined by the selected product type. This allows different product types to have their own product data structures without requiring a separate form for each type.
+
+Fields can include text, descriptions, colors, checkboxes, and other supported field types. Related fields can be organized into sections, making product data easier to navigate.
+
+![Dynamic Product Fields](https://github.com/user-attachments/assets/a3cec71f-3322-4d2d-96f1-e87c73639fc8)
+
+### Multilingual Product Data
+
+YAP supports translations of product fields for different locales. Select a locale to view or edit the corresponding translated values alongside the default field values.
+
+This helps you manage product information for multiple languages in one central interface.
 
 
-
-
-Centralized Product Data Management
 Powerful Plugin Interface
 
 
-Define reusable product templates with predefined fields and default values to ensure consistent product data from the start.
 Multilingual Content
 Create and manage translations for product content across multiple languages.
 UI Localization
