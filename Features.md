@@ -82,44 +82,85 @@ The following plugins demonstrate how YAP's plugin system can be used to extend 
 
 These examples illustrate how plugins can integrate additional functionality into YAP while keeping their implementation organized in separate plugin directories.
 
-Multilingual Content
-Create and manage translations for product content across multiple languages.
-UI Localization
-Translate the user interface into 40 languages, making YAP accessible to users worldwide.
-Custom Product Identifiers
-Define and manage product identifiers such as GTIN, EAN, and other industry-specific codes.
-Advanced Field Filtering
-Personalized Table Views
-Let each user customize visible columns to create a product overview tailored to their workflow.
-Seamless Software Updates
-Keep YAP up to date with a maintainable architecture designed to support smooth upgrades and ongoing improvements.
-Comprehensive Automated Testing
-Continuously test the entire codebase with automated tests throughout development to ensure reliability and maintainability.
-Role Management
+## Multilingual Content
+
+YAP allows you to manage locales and define which languages are available for content translations.
+
+For each locale, you can configure whether it is used for content translations. This lets you control which languages are available when translating product data, while maintaining a single, centralized product information management system.
+
+![Plugin Manager](https://github.com/user-attachments/assets/87bc5eba-9504-4567-84a3-6317bfa005a6)
+
+## UI Localization
+
+YAP supports multiple languages for its administration interface. Users can change the interface language independently of the languages configured for product content translations.
+
+The administration interface includes translations for field labels, navigation items, buttons, and other UI elements. Product types and field names can also be translated, allowing their localized names to be displayed throughout the interface.
+
+![Title translation](https://github.com/user-attachments/assets/b9118285-5cba-42f5-ad75-668b0941d26a)
+
+### Available Languages
+
+YAP provides administration interface translations in the following languages:
+
+* Arabic
+* Basque
+* Bulgarian
+* Catalan
+* Chinese (Simplified)
+* Chinese (Traditional)
+* Croatian
+* Czech
+* Danish
+* Dutch
+* English
+* Finnish
+* French
+* Galician
+* German
+* Greek
+* Hebrew
+* Hungarian
+* Armenian
+* Indonesian
+* Italian
+* Luxembourgish
+* Lithuanian
+* Macedonian
+* Norwegian
+* Polish
+* Portuguese (Brazil)
+* Portuguese (Portugal)
+* Romanian
+* Russian (ru_UA)
+* Serbian
+* Slovak
+* Slovenian
+* Spanish
+* Swedish
+* Turkish
+* Ukrainian
+
+The available interface languages are provided through translation files in the application.
+
+![Language Selection](https://github.com/user-attachments/assets/3048b420-abce-4fd4-b6c7-9e0817238e99)
+
+## Custom Product Identifiers
+## Advanced Field Filtering
+## Personalized Table Views
+## Seamless Software Updates
+## Comprehensive Automated Testing
+## Role Management
+## Digital Asset Management
+## Automated Data Cleansing
+
 Product Variants & Inherited Attributes
-Digital Asset Management
-Automated Data Cleansing
-Automatically clean and standardize product data to improve consistency and data quality.
-EE
 External File Storage
-Store and serve product files, including images and datasheets, from external storage providers.
-EE
 Real-Time Update Notifications
-Get notified about product data changes through message brokers such as AMQP or Amazon SQS.
-EE
 Event-Driven Updates
-Publish product data updates to message brokers such as AMQP or Amazon SQS for downstream systems to consume.
 Flexible Data Import & Export
 Configurable Product Feed Generator
-Generate product feeds for different channels with extensive control over fields, filters, and output formats.
 Channel-Specific Exports
-EE
 Custom Data Entities
-Create custom entities, such as manufacturers, with dedicated fields to manage entity-specific information.
-EE
 Scalable Search & Caching
-Integrate technologies such as Redis and Elasticsearch to optimize performance when handling large product datasets.
 Rich Demo Data
-EE
 AI-Powered Enrichment & Translation
-Use AI to fill in missing product information, generate content, and translate product data into multiple languages.
