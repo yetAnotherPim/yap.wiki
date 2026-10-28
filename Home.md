@@ -12,13 +12,13 @@ Discover YAP's capabilities and planned features on the [Features page](https://
 
 ## Getting Started
 
-New to YAP? Start with the [[Setup Guide](https://github.com/yetAnotherPim/yap/wiki/Setup)](https://github.com/yetAnotherPim/yap/wiki/Setup) to learn how to install and configure the application.
+New to YAP? Start with the [Setup Guide](https://github.com/yetAnotherPim/yap/wiki/Setup) to learn how to install and configure the application.
 
 Explore the wiki to learn more about YAP's features and configuration options:
 
-- [[Setup Guide](https://github.com/yetAnotherPim/yap/wiki/Setup)](https://github.com/yetAnotherPim/yap/wiki/Setup)
-- [[Plugins](https://github.com/yetAnotherPim/yap/wiki/Plugins)](https://github.com/yetAnotherPim/yap/wiki/Plugins)
-- [[API Documentation](https://yet-another-pim.eu/api-docs/index.html)](https://yet-another-pim.eu/api-docs/index.html)
+- [Setup Guide](https://github.com/yetAnotherPim/yap/wiki/Setup)
+- [Plugins](https://github.com/yetAnotherPim/yap/wiki/Plugins)
+- [API Documentation](https://yet-another-pim.eu/api-docs/index.html)
 
 ## Contributing
 
@@ -28,7 +28,7 @@ Please include appropriate tests with your contributions.
 
 ## Learn More
 
-Visit the [[official YAP website](https://yet-another-pim.eu/)](https://yet-another-pim.eu/) to learn more about the project.
+Visit the [official YAP website](https://yet-another-pim.eu/) to learn more about the project.
 
 ---
 
