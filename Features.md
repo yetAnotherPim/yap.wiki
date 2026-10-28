@@ -14,8 +14,6 @@ Create and manage product types by defining a unique code and a title.
 
 ![Product Type configuration](https://github.com/user-attachments/assets/10e38ba1-457b-4352-a3cb-0767e95d5c4e)
 
-<img width="1386" height="643" alt="Bildschirmfoto 2026-10-28 um 12 33 21" src="https://github.com/user-attachments/assets/10e38ba1-457b-4352-a3cb-0767e95d5c4e" />
-
 ### Configuring Fields
 
 Add fields to a product type and configure each field individually:
@@ -36,9 +34,12 @@ Add fields to a product type and configure each field individually:
 
 These templates provide a consistent structure for products of the same type while allowing you to customize field configurations to meet your requirements.
 
-<img width="1378" height="852" alt="Bildschirmfoto 2026-10-28 um 12 33 50" src="https://github.com/user-attachments/assets/a01dc400-2155-4b0a-a725-90629850aa61" />
+![Configuring Fields](https://github.com/user-attachments/assets/a01dc400-2155-4b0a-a725-90629850aa61)
 
-<img width="1392" height="573" alt="Bildschirmfoto 2026-10-28 um 12 40 06" src="https://github.com/user-attachments/assets/d27fcfb3-eb8e-4227-b123-4734fca32d9a" />
+![Configuring Field options](https://github.com/user-attachments/assets/d27fcfb3-eb8e-4227-b123-4734fca32d9a)
+
+
+
 
 
 Centralized Product Data Management
