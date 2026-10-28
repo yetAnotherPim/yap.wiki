@@ -12,6 +12,8 @@ Product Type Templates allow you to define reusable structures for your products
 
 Create and manage product types by defining a unique code and a title.
 
+![Product Type configuration](https://github.com/user-attachments/assets/10e38ba1-457b-4352-a3cb-0767e95d5c4e)
+
 <img width="1386" height="643" alt="Bildschirmfoto 2026-10-28 um 12 33 21" src="https://github.com/user-attachments/assets/10e38ba1-457b-4352-a3cb-0767e95d5c4e" />
 
 ### Configuring Fields
