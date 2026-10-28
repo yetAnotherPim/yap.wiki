@@ -62,9 +62,25 @@ YAP supports translations of product fields for different locales. Select a loca
 
 This helps you manage product information for multiple languages in one central interface.
 
+## Powerful Plugin Interface
 
-Powerful Plugin Interface
+YAP provides a flexible plugin system that allows you to extend the application with additional functionality and integrate custom components.
 
+Plugins can provide their own services.yaml to register services, Twig template directories for custom templates, translation directories for localized messages, and assets for their frontend components.
+
+The Plugin Manager provides an overview of installed plugins, including their versions and activation status. Plugins can be enabled or disabled, and assets can be compiled when required.
+
+![Plugin Manager](https://github.com/user-attachments/assets/db49475b-f7dd-494d-9d3c-9a43ca145198)
+
+### Example Plugins
+
+The following plugins demonstrate how YAP's plugin system can be used to extend the application:
+
+[JsConsumer Plugin](https://github.com/yetAnotherPim/yap/tree/main/src/plugins/JsConsumer) — Provides JavaScript consumer functionality.
+
+[Scheduler Plugin](https://github.com/yetAnotherPim/yap/tree/main/src/plugins/Scheduler) — Integrates scheduled task functionality.
+
+These examples illustrate how plugins can integrate additional functionality into YAP while keeping their implementation organized in separate plugin directories.
 
 Multilingual Content
 Create and manage translations for product content across multiple languages.
