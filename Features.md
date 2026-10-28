@@ -218,6 +218,14 @@ The cleanup is handled by the Scheduler plugin.
 
 For more details, see the [[Scheduler plugin documentation](https://github.com/yetAnotherPim/yap/wiki/Plugins#scheduler)](https://github.com/yetAnotherPim/yap/wiki/Plugins#scheduler).
 
+## System Status Checks
+
+YAP monitors important system conditions and displays warnings on the dashboard when potential configuration issues or operational problems are detected.
+
+These checks help administrators identify configuration problems and operational issues before they interfere with everyday use of YAP.
+
+![System Status](https://github.com/user-attachments/assets/0c9aa540-9a47-4fb0-9a40-09793b9e82b8)
+
 Product Variants & Inherited Attributes
 External File Storage
 Real-Time Update Notifications
