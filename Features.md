@@ -11,6 +11,9 @@ Product Type Templates allow you to define reusable structures for your products
 ### Managing Product Types
 
 Create and manage product types by defining a unique code and a title.
+
+<img width="1386" height="643" alt="Bildschirmfoto 2026-10-28 um 12 33 21" src="https://github.com/user-attachments/assets/10e38ba1-457b-4352-a3cb-0767e95d5c4e" />
+
 ### Configuring Fields
 
 Add fields to a product type and configure each field individually:
@@ -30,8 +33,6 @@ Add fields to a product type and configure each field individually:
 * **Sections**: Group related fields into sections to organize the product form.
 
 These templates provide a consistent structure for products of the same type while allowing you to customize field configurations to meet your requirements.
-
-<img width="1386" height="643" alt="Bildschirmfoto 2026-10-28 um 12 33 21" src="https://github.com/user-attachments/assets/10e38ba1-457b-4352-a3cb-0767e95d5c4e" />
 
 <img width="1378" height="852" alt="Bildschirmfoto 2026-10-28 um 12 33 50" src="https://github.com/user-attachments/assets/a01dc400-2155-4b0a-a725-90629850aa61" />
 
