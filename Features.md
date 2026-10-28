@@ -151,6 +151,25 @@ YAP allows you to define custom product identifiers to match your business requi
 Examples include GTIN (Global Trade Item Number), EAN (European Article Number), and internal article numbers. You can configure the identifiers that are relevant to your products instead of being restricted to a fixed set of predefined identifiers.
 
 ## Advanced Field Filtering
+
+YAP provides advanced filtering capabilities that allow you to combine multiple criteria when searching for products.
+
+Filters are organized into categories, including identifiers, product fields, translations, and general product properties. Depending on the field type, different filter operators and input controls are available.
+
+Examples include:
+
+- **Identifiers:** Filter products by identifier values, such as GTIN, or check whether an identifier is set.
+- **Product fields:** Filter by field values using supported operators, such as `contains`.
+- **Translations:** Search for products based on translated field values.
+- **Boolean fields:** Filter by enabled or disabled states, such as whether a product is active on eBay.
+- **Product types:** Select products of a specific product type.
+- **Date and time fields:** Filter products based on creation or update timestamps.
+
+You can select multiple filters, configure their criteria, and apply them together to narrow down the product list. This makes it easier to find specific products, even in large product catalogs.
+
+![Filter #1](https://github.com/user-attachments/assets/4e2d53e2-ebca-47fb-98d3-2ecdd2dd7378)
+![Filter #2](https://github.com/user-attachments/assets/271a7f66-1392-4988-80c4-cb73c6011074)
+
 ## Personalized Table Views
 ## Seamless Software Updates
 ## Comprehensive Automated Testing
