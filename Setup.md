@@ -123,8 +123,8 @@ php /path/to/your/app/bin/console messenger:consume product_update --time-limit=
 
 See the Symfony documentation for configuration examples:
 
-- [[Supervisor configuration](https://symfony.com/doc/current/messenger.html#messenger-supervisor)](https://symfony.com/doc/current/messenger.html#messenger-supervisor)
-- [[Systemd configuration](https://symfony.com/doc/current/messenger.html#systemd-configuration)](https://symfony.com/doc/current/messenger.html#systemd-configuration)
+- [Supervisor configuration](https://symfony.com/doc/current/messenger.html#messenger-supervisor)
+- [Systemd configuration](https://symfony.com/doc/current/messenger.html#systemd-configuration)
 
 **Alternative: JsConsumer plugin**
 
