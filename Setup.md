@@ -1,3 +1,96 @@
+## Setup for production
+
+### 1. Get the source code
+
+Clone the repository or create a new project using Composer:
+
+**Option A: Clone the repository**
+```bash
+git clone git@github.com:yetAnotherPim/yap.git
+cd yap
+```
+
+**Option B: Install via Composer**
+```bash
+composer create-project yet-another-pim/yap
+cd yap
+```
+
+### 2. Configure the production environment
+
+Set the environment variables for the installation:
+
+```bash
+export APP_ENV=prod
+export APP_DEBUG=0
+```
+
+### 3. Install dependencies
+
+Install Composer dependencies without development packages and optimize the autoloader:
+
+```bash
+composer install --no-dev --optimize-autoloader
+```
+
+### 4. Configure the application
+
+Run the interactive setup wizard to configure the database connection and generate the required application secrets:
+
+```bash
+php bin/console yap:setup
+```
+
+### 5. Create and initialize the database
+
+Create the configured database:
+
+```bash
+php bin/console doctrine:database:create --if-not-exists
+```
+
+Apply the database migrations:
+
+```bash
+php bin/console doctrine:migrations:migrate --allow-no-migration
+```
+
+### 6. Generate the JWT key pair
+
+Generate the private and public keys required for JWT authentication:
+
+```bash
+php bin/console lexik:jwt:generate-keypair --skip-if-exists
+```
+
+### 7. Create the first user
+
+Create the initial administrator account:
+
+```bash
+php bin/console yap:user:create
+```
+
+### 8. Prepare the production environment
+
+Compile the environment variables into `.env.local.php`:
+
+```bash
+composer dump-env prod
+```
+
+### 9. Compile frontend assets
+
+Compile the AssetMapper assets for production:
+
+```bash
+php bin/console asset-map:compile
+```
+
+The application is now initialized and ready for further production configuration.Setup for production
+
+
+
 ## Coming soon
 
 Notes:
