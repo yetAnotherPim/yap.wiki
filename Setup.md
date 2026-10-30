@@ -1,3 +1,19 @@
+## Configuration
+
+### PHP configuration
+
+YAP may require an increased `max_input_vars` setting, especially when working with product types that contain many fields or when submitting large forms.
+
+The default PHP value is typically `1000`. We recommend setting it to at least `10000`:
+
+```ini
+max_input_vars = 10000
+```
+
+You can configure this value in your PHP configuration (`php.ini`).
+
+Make sure the setting also applies to the PHP runtime used by your web server (PHP-FPM or Apache), not just the CLI.
+
 ## Setup for production
 
 ### 1. Get the source code
