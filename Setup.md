@@ -105,36 +105,28 @@ php bin/console asset-map:compile
 
 The application is now initialized and ready for further production configuration.Setup for production
 
+## Background Workers
 
+YAP uses Symfony Messenger to process asynchronous messages.
 
-## Coming soon
+### Product updates (`product_update`)
 
-Notes:
+The `product_update` transport processes product update messages asynchronously.
 
--setup command
-    after composer install
-    set db config
-    dump env for prod
-    create keys
-    assets compile
-    offer loading demodata
-    -> test via pipeline (supported php versions) with fixture for api user and check api is available
+For production environments, configure a dedicated Messenger consumer for this transport using **Supervisor** or **Systemd**, as recommended by Symfony.
 
+The consumer command is:
 
-Config:
-max_input_vars=10000
+```bash
+php /path/to/your/app/bin/console messenger:consume product_update --time-limit=3600
+```
 
+See the Symfony documentation for configuration examples:
 
-console messenger:consume scheduler_default --time-limit=3600
+- [[Supervisor configuration](https://symfony.com/doc/current/messenger.html#messenger-supervisor)](https://symfony.com/doc/current/messenger.html#messenger-supervisor)
+- [[Systemd configuration](https://symfony.com/doc/current/messenger.html#systemd-configuration)](https://symfony.com/doc/current/messenger.html#systemd-configuration)
 
-Configure via Supervisor:
-https://symfony.com/doc/current/messenger.html#messenger-supervisor
-Command: php /path/to/your/app/bin/console messenger:consume scheduler_default --time-limit=3600
+**Alternative: JsConsumer plugin**
 
-Configure via Systemd:
-https://symfony.com/doc/current/messenger.html#systemd-configuration
-ExecStart=php /path/to/your/app/bin/console messenger:consume scheduler_default --time-limit=3600
+Instead of running a dedicated background worker, you can use the **JsConsumer** plugin to process product updates through a JavaScript consumer.
 
-TODO:
-- setup
-- product_update queue or js consumer
