@@ -65,6 +65,11 @@ Create the configured database:
 php bin/console doctrine:database:create --if-not-exists
 ```
 
+Create tables:
+```
+php bin/console doctrine:schema:create
+```
+
 Apply the database migrations:
 
 ```bash
