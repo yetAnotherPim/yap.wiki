@@ -1,0 +1,1 @@
+APP_DEBUG=0 symfony console yap:demo --count=10000
