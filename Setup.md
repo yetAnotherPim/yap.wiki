@@ -2,17 +2,25 @@
 
 ### PHP configuration
 
-YAP may require an increased `max_input_vars` setting, especially when working with product types that contain many fields or when submitting large forms.
+YAP may require increased PHP limits, especially when working with product types that contain many fields, submitting large forms or uploading large files.
 
-The default PHP value is typically `1000`. We recommend setting it to at least `5000`:
+We recommend the following PHP settings:
 
 ```ini
 max_input_vars = 5000
+upload_max_filesize = 20M
+post_max_size = 25M
 ```
 
-You can configure this value in your PHP configuration (`php.ini`).
+- `max_input_vars`: The maximum number of input variables accepted in a single request. The default value is typically `1000`. We recommend at least `5000`.
+- `upload_max_filesize`: The maximum size of an individual uploaded file.
+- `post_max_size`: The maximum size of the entire POST request. This should be larger than `upload_max_filesize` to account for additional form data and multiple uploaded files.
 
-Make sure the setting also applies to the PHP runtime used by your web server (PHP-FPM or Apache), not just the CLI.
+You can configure these values in your PHP configuration (`php.ini`).
+
+Make sure the settings also apply to the PHP runtime used by your web server (PHP-FPM or Apache), not just the CLI.
+
+**Note:** The web server may have additional request-size limits. For example, when using Nginx, check the `client_max_body_size` directive and configure it accordingly.
 
 ## File Permissions
 
