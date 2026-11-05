@@ -1,8 +1,6 @@
-## Demo Data
-
 YAP provides a console command to generate demo data for testing and demonstration purposes.
 
-### Generate demo data
+## Generate demo data
 
 ```bash
 php bin/console yap:demo-data
@@ -16,7 +14,7 @@ Use the `--count` option to specify a different number of products:
 php bin/console yap:demo-data --count=10000
 ```
 
-### Notes
+## Notes
 
 - The `--count` option specifies the number of additional products to generate.
 - Existing reference data (locales, field types and product types) is reused.
