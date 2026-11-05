@@ -14,6 +14,22 @@ You can configure this value in your PHP configuration (`php.ini`).
 
 Make sure the setting also applies to the PHP runtime used by your web server (PHP-FPM or Apache), not just the CLI.
 
+## File Permissions
+
+The following directories must be writable by the PHP application:
+
+- `var/` – Symfony cache, logs and runtime data.
+- `public/uploads/` – uploaded files.
+- `public/assets/` – compiled and generated assets.
+
+Make sure the user running PHP has the necessary write permissions for these directories.
+
+**Web Server Configuration**
+
+For configuring file permissions and setting up the correct permissions for the web server and CLI users, refer to the official [Symfony documentation: Configuring Permissions for Symfony Applications](https://symfony.com/doc/current/setup/file_permissions.html#configuring-permissions-for-symfony-applications).
+
+Do not grant write permissions to the entire project directory. Source code, configuration files and dependencies should remain read-only for the web server.
+
 ## Setup for production
 
 ### 1. Get the source code
