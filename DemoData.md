@@ -5,7 +5,7 @@ YAP provides a console command to generate demo data for testing and demonstrati
 ### Generate demo data
 
 ```bash
-symfony console yap:demo-data
+php bin/console yap:demo-data
 ```
 
 By default, 100 additional products are generated.
@@ -13,7 +13,7 @@ By default, 100 additional products are generated.
 Use the `--count` option to specify a different number of products:
 
 ```bash
-symfony console yap:demo-data --count=10000
+php bin/console yap:demo-data --count=10000
 ```
 
 ### Notes
@@ -24,5 +24,5 @@ symfony console yap:demo-data --count=10000
 - When running in the `dev` environment, set `APP_DEBUG=0` to reduce memory consumption when generating large amounts of data:
 
 ```bash
-APP_DEBUG=0 symfony console yap:demo-data --count=10000
+APP_DEBUG=0 php bin/console yap:demo-data --count=10000
 ```
